@@ -1,0 +1,1 @@
+we performed a systematic gain-of-function screen of human transcription factors and identified that overexpression of ID4 (Inhibitor of DNA Binding 4) enhances CAR T proliferation, and promotes sustained anti-tumour activity in multiple solid tumour xenograft models.
